@@ -1,0 +1,6 @@
+{
+  "name": "স্মার্ট সার ডিলার",
+  "description": "BCIC ও BADC অনুমোদিত সার ডিলার, গোডাউন ম্যানেজার ও কৃষি কর্মকর্তাদের জন্য অফলাইন-ফার্স্ট স্মার্ট সার ডিলার ম্যানেজমেন্ট সফটওয়্যার।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
